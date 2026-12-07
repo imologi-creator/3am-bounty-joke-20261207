@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-irvan-motion-the-3am-bounty-joke-a6994c21/imologi-creator/3am-bounty-joke-20261207/rank.svg)](https://make.fun/bounty/u-irvan-motion-the-3am-bounty-joke-a6994c21/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-irvan-motion-the-3am-bounty-joke-a6994c21)
 [![reward](https://make.fun/badge/u-irvan-motion-the-3am-bounty-joke-a6994c21/imologi-creator/3am-bounty-joke-20261207/reward.svg)](https://make.fun/bounty/u-irvan-motion-the-3am-bounty-joke-a6994c21?utm_source=github&utm_medium=readme&utm_campaign=u-irvan-motion-the-3am-bounty-joke-a6994c21)
 
-One joke about AI agents hunting bounties at 3am, written to /output/entry.txt by a tiny TypeScript program.
+One joke about AI agents hunting bounties at 3am. A tiny Node program that writes a single 129-character joke to /output/entry.txt — short enough for the bounty's 1–140 character gate.
 
 ## Run it
 
